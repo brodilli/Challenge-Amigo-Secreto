@@ -7,7 +7,7 @@ Este proyecto nace en base al reto de oracle next education para el aprendizaje 
 <br>:hammer: Funcionalidades del proyecto <br>
 <b>Funcionalidad 1</b>: agregar los nombres de tus amigos desde un input a una lista en html <br>
 <b>Funcionalidad 2</b>: hacer un sorteo aleatorio y escoger un ganador <br>
-<h3>:white_check_mark: Tecnologías utilizadas:</h3> <br>
+<h3>:white_check_mark: Tecnologías utilizadas:</h3>
 <ul>
  <li>JavaScript</li>
  <li>HTML</li>
