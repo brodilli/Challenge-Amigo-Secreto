@@ -23,4 +23,6 @@ function sortearAmigo() {
     }
     var ganador = amigos[Math.floor(Math.random() * amigos.length)];
     document.getElementById("resultado").innerHTML = "El ganador del sorteo es: " + ganador;
+    document.getElementById("listaAmigos").innerHTML = "";
+    amigos = [];
 }
