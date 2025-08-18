@@ -13,3 +13,8 @@ Funcionalidad 2: hacer un sorteo aleatorio y escoger un ganador <br>
  <li>HTML</li>
  <li>CSS</li>
 </ul>
+<a href="https://github.com/brodilli" target="_blank" style="text-decoration:none; text-align:center; display:inline-block;">
+  <img src="https://avatars.githubusercontent.com/u/80786960?s=400&u=dfc6ab7d3a2f7f7e5ce0c783c64c9285ebfd363b&v=4" width="115" alt="Fernando Cibrián"><br>
+  <sub>Fernando Cibrián</sub>
+</a>
+
