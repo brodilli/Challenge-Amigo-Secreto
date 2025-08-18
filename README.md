@@ -1,6 +1,12 @@
 <h1 aling="center">Challenge Amigo Secreto Oracle Next Education</h1>
 <img width="847" height="249" alt="banner-challenge" src="https://github.com/user-attachments/assets/553c6bb6-7b4e-41ed-a89f-62ba12a53401" />
 <br>
+<a href="https://github.com/brodilli/Challenge-Amigo-Secreto/releases">
+  <img src="https://img.shields.io/badge/version-1.0.0-blue" alt="version">
+</a>
+<a href="https://github.com/brodilli/Challenge-Amigo-Secreto/stargazers">
+  <img src="https://img.shields.io/github/stars/brodilli/Challenge-Amigo-Secreto?style=social" alt="GitHub Repo stars">
+</a>
 <h3>:rocket: Descripción del proyecto<br></h3>
 Este proyecto nace en base al reto de oracle next education para el aprendizaje de la lógica de programación,
  El Desafío <b>Amigo Secreto</b> es un paso importante para el éxito en el programa ONE. A través de la práctica y el perfeccionamiento de la lógica de programación, podrás consolidar tus conocimientos, dominar el pensamiento lógico, mejorar tus habilidades de análisis y resolución de problemas, y ampliar tu perspectiva en el mundo del desarrollo.
